@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generated reports
+*_report_*.txt
+server_report_*.txt
+client_report_*.txt
+
+# Large local test files
+test_10mb_file
+test_100mb_file
+test_500mb_file
+
+# Received output files
+received_*
